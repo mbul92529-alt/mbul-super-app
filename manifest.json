@@ -1,0 +1,10 @@
+{
+  "name": "MBUL SUPER APP",
+  "short_name": "MBUL",
+  "description": "Satu platform untuk banyak kebutuhan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#07152e",
+  "icons": []
+}
